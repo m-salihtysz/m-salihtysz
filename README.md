@@ -26,13 +26,13 @@
 <h2 align="center">💻 Programlama Dilleri</h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" height="20" alt="C#">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" height="20" alt="Python">
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" height="20" alt="C++">
-  <img src="https://img.shields.io/badge/Java-E78B2D?style=for-the-badge&logo=openjdk&logoColor=white" height="20" alt="Java">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" height="20" alt="TypeScript">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" height="20" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" height="20" alt="Dart">
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" height="26" alt="C#">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" height="26" alt="Python">
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" height="26" alt="C++">
+  <img src="https://img.shields.io/badge/Java-E78B2D?style=for-the-badge&logo=openjdk&logoColor=white" height="26" alt="Java">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" height="26" alt="TypeScript">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" height="26" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" height="26" alt="Dart">
 </p>
 
 ---
@@ -40,12 +40,12 @@
 <h2 align="center">⚙️ Backend ve Web Geliştirme</h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" height="20" alt=".NET">
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" height="20" alt="FastAPI">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" height="20" alt="Node.js">
-  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" height="20" alt="Angular">
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" height="20" alt="Flutter">
-  <img src="https://img.shields.io/badge/REST_API-2F5D9E?style=for-the-badge" height="20" alt="REST API">
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" height="26" alt=".NET">
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" height="26" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" height="26" alt="Node.js">
+  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" height="26" alt="Angular">
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" height="26" alt="Flutter">
+  <img src="https://img.shields.io/badge/REST_API-2F5D9E?style=for-the-badge" height="26" alt="REST API">
 </p>
 
 ---
@@ -53,13 +53,13 @@
 <h2 align="center">☁️ Cloud ve DevOps</h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" height="20" alt="Linux">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" height="20" alt="Docker">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" height="20" alt="Git">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" height="20" alt="GitHub">
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" height="20" alt="GitHub Actions">
-  <img src="https://img.shields.io/badge/CI/CD-F37626?style=for-the-badge" height="20" alt="CI/CD">
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge" height="20" alt="AWS">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" height="26" alt="Linux">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" height="26" alt="Docker">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" height="26" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" height="26" alt="GitHub">
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" height="26" alt="GitHub Actions">
+  <img src="https://img.shields.io/badge/CI/CD-F37626?style=for-the-badge" height="26" alt="CI/CD">
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge" height="26" alt="AWS">
 </p>
 
 ---
@@ -67,12 +67,12 @@
 <h2 align="center">🌐 Ağ ve Güvenlik</h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/TCP/IP-2F73C9?style=for-the-badge" height="20" alt="TCP/IP">
-  <img src="https://img.shields.io/badge/DNS-4F7BE8?style=for-the-badge" height="20" alt="DNS">
-  <img src="https://img.shields.io/badge/HTTP/HTTPS-235A78?style=for-the-badge" height="20" alt="HTTP/HTTPS">
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" height="20" alt="Wireshark">
-  <img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge" height="20" alt="Nmap">
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" height="20" alt="Linux">
+  <img src="https://img.shields.io/badge/TCP/IP-2F73C9?style=for-the-badge" height="26" alt="TCP/IP">
+  <img src="https://img.shields.io/badge/DNS-4F7BE8?style=for-the-badge" height="26" alt="DNS">
+  <img src="https://img.shields.io/badge/HTTP/HTTPS-235A78?style=for-the-badge" height="26" alt="HTTP/HTTPS">
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" height="26" alt="Wireshark">
+  <img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge" height="26" alt="Nmap">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" height="26" alt="Linux">
 </p>
 
 ---
@@ -80,8 +80,8 @@
 <h2 align="center">🗄️ Veritabanları</h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" height="20" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" height="20" alt="MongoDB">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" height="26" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" height="26" alt="MongoDB">
 </p>
 
 <br>
@@ -95,10 +95,10 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mehmet-salih-tuysuz/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="24" alt="LinkedIn">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="26" alt="LinkedIn">
   </a>
   <a href="https://github.com/m-salihtysz">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" height="24" alt="GitHub">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" height="26" alt="GitHub">
   </a>
 </p>
 
