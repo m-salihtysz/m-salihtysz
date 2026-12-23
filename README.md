@@ -17,7 +17,7 @@
 
 ---
 
-<h2 align="center">Tech Stack</h2>
+<h2 align="center">Teknolojiler</h2>
 
 <h3 align="center">Programlama Dilleri</h3>
 
