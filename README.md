@@ -1,29 +1,25 @@
 <h1 align="center">👋 Merhaba, ben Mehmet Salih Tüysüz</h1>
 
-<h2 align="center">💻 Bilgisayar Mühendisi</h2>
+<h2 align="center">Bilgisayar Mühendisi</h2>
 
-<h4 align="center">⚙️ Backend Mühendisliği • 🤖 AI Sistemleri • ☁️ DevOps • 🌐 Ağ ve Güvenlik</h4>
-
-<p align="center">
-  Backend sistemler, AI uygulamaları, DevOps ve ağ güvenliği üzerine projeler geliştiriyorum.
-</p>
+<h4 align="center">Backend Mühendisliği • AI Sistemleri • DevOps • Ağ ve Güvenlik</h4>
 
 ---
 
-## 🚀 Hakkımda
+## Hakkımda
 
 - 💻 **Backend, AI, DevOps ve Ağ Güvenliği** alanlarına odaklanan Bilgisayar Mühendisi
 - ⚙️ **.NET, FastAPI ve Node.js** ile backend sistemler geliştiriyorum
 - 🔐 **Linux güvenliği, ağ iletişimi ve trafik analizi** üzerine pratik yapıyorum
 - 🤖 **AI** entegre uygulamalar geliştiriyorum
 - 🐳 **Docker** ile konteyner tabanlı sistemler geliştiriyorum
-- 🌐 **Cloud tabanlı mimari, DevOps ve altyapı** konularıyla ilgileniyorum
+- ☁️ **Cloud tabanlı mimari, DevOps ve altyapı** konularıyla ilgileniyorum
 
 ---
 
-<h2 align="center">🛠️ Teknolojiler ve Araçlar</h2>
+<h2 align="center">Tech Stack</h2>
 
-<h2 align="center">💻 Programlama Dilleri</h2>
+<h3 align="center">Programlama Dilleri</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" height="26" alt="C#">
@@ -37,7 +33,7 @@
 
 ---
 
-<h2 align="center">⚙️ Backend ve Web Geliştirme</h2>
+<h3 align="center">Backend ve Web Geliştirme</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" height="26" alt=".NET">
@@ -50,7 +46,7 @@
 
 ---
 
-<h2 align="center">☁️ Cloud ve DevOps</h2>
+<h3 align="center">Cloud ve DevOps</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" height="26" alt="Linux">
@@ -64,7 +60,7 @@
 
 ---
 
-<h2 align="center">🌐 Ağ ve Güvenlik</h2>
+<h3 align="center">Ağ ve Güvenlik</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/TCP/IP-2F73C9?style=for-the-badge" height="26" alt="TCP/IP">
@@ -77,7 +73,7 @@
 
 ---
 
-<h2 align="center">🗄️ Veritabanları</h2>
+<h3 align="center">Veritabanları</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" height="26" alt="PostgreSQL">
