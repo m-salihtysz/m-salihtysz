@@ -84,24 +84,6 @@
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" height="26" alt="MongoDB">
 </p>
 
-<br>
-<br>
-
----
-
-<br>
-
-<h2 align="center">🌐 Bağlantılar</h2>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/mehmet-salih-tuysuz/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="26" alt="LinkedIn">
-  </a>
-  <a href="https://github.com/m-salihtysz">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" height="26" alt="GitHub">
-  </a>
-</p>
-
 ---
 
 <p align="center">
